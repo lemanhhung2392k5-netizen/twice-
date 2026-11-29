@@ -20,8 +20,8 @@ void PrintRawBytes
 
 void DumpbitField
 
--point into the struct declaration
--call back the PrintRawbytes 
+- point into the struct declaration
+- call back the PrintRawbytes 
 
 Main
 - define PRINT_FIELD defination 
